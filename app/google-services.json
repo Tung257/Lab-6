@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "104500075901",
+    "firebase_url": "https://lab6-4097a-default-rtdb.firebaseio.com",
+    "project_id": "lab6-4097a",
+    "storage_bucket": "lab6-4097a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104500075901:android:cc6944d0b07a492e6c8014",
+        "android_client_info": {
+          "package_name": "com.example.lab6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAekpdo79qRt3wxel15WCpbK5gr8K0CqO8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
